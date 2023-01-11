@@ -71,7 +71,7 @@ Feat: "구현 기능/제목"
 
 구현 사항에 대한 상세 내용
 
-Resolves: #issue
-Ref: #issue
-Related to: #issue, issue2
+Resolves: #312
+Ref: #1
+Related to: #22, #32
 ```
