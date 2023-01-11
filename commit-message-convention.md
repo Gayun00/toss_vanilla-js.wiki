@@ -21,7 +21,9 @@ Fix : 버그 수정
 
 Docs : 문서 수정
 
-Style : 코드 포맷팅, 세미콜론 누락, 코드 변경이 없는 경우
+Style : css 스타일링 수정, UI 변경
+
+Correct: 코드 포맷팅, 세미콜론, 변수명 변경
 
 Refactor : 코드 리펙토링
 
